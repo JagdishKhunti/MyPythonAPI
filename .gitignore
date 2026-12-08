@@ -1,0 +1,21 @@
+# Virtual environment — never commit this
+venv/
+
+# Python compiled files
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables — never commit secrets
+.env
+
+# VS Code settings
+.vscode/
+
+# Pytest cache
+.pytest_cache/
+
+# Distribution / build
+dist/
+build/
+*.egg-info/
